@@ -368,6 +368,9 @@ scoreboard objectives add lem.afk.check.drop minecraft.custom:minecraft.drop
 ##Mod detection
 scoreboard objectives add lem.fabric.banhammer dummy
 
+##Game options randomization
+scoreboard objectives add lem.randomsettings dummy
+
 ##For addons to disable the built-in UI
 #Game
 scoreboard objectives add lem.ui.game.java.override dummy

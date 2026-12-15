@@ -33,8 +33,11 @@ function lem.base:menu/configure/runner
 ##Reset players
 function lem.base:game/playerreset
 
+##Randomize game settings
+execute if score #Store lem.randomsettings matches 1 run function lem.base:menu/load/host/randomizer/run
+
 ##If there are 0 maps enabled, reset enabled maps
-execute if score #Store lem.mapcount matches 0 run function lem.base:menu/load/host/defaults/map
+execute if score #Store lem.mapcount matches 0 run function #lem.base:menu/load/host/defaults/map
 
 ##Load enabled maps
 function #lem.base:mapdecider/loadenabled
