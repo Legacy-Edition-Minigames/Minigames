@@ -460,6 +460,12 @@ execute as f4cf5b63-31e6-41fd-98c3-ec97168f3720 run scoreboard players set @s le
 execute as 78af622b-a7fc-4adc-8ba2-3ed561822404 run scoreboard players set @s lem.patreon 3
 #Jackboy317YT
 execute as f7351395-b16b-4b15-a91b-06d563568e4f run scoreboard players set @s lem.patreon 1
+#Kairiawa
+execute as b4b8d0b5-66f1-42f8-9b01-ad7c3657c35f run scoreboard players set @s lem.patreon 3
+#QubixTales
+execute as 26896f40-d319-4bf4-a38c-6dfebe3dd6de run scoreboard players set @s lem.patreon 2
+#Corvidiot
+execute as df2a0038-54bf-4902-8726-7a6d1c26b4d9 run scoreboard players set @s lem.patreon 3
 
 ##Reset heart if no longer subscribed
 #Tiny

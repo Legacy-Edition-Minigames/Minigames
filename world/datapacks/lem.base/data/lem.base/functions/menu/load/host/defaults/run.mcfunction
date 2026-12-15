@@ -31,5 +31,8 @@ scoreboard players set #Store lem.timelimit 2
 ##Disable mods
 scoreboard players set #Store lem.enablemods 0
 
+##Disable random settings
+scoreboard players set #Store lem.randomsettings 0
+
 ##Run functions for addons
 function #lem.base:menu/load/host/defaults/run
