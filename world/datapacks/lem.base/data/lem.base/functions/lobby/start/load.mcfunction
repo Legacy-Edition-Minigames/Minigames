@@ -20,7 +20,7 @@ function lem.base:lobby/start/timer/start
 execute unless score #Store lem.gimode matches 2 run function lem.base:ui/panorama/start
 
 ##Start ready check
-function lem.base:lobby/ready/check
+function lem.base:lobby/ready/start
 
 ##Start nodrop check
 function lem.base:lobby/nodrop/check
