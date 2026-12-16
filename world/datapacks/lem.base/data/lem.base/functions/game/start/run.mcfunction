@@ -1,3 +1,6 @@
+##Stop lobby custom scripts
+function lem.base:lobby/custom/stop
+
 ##Unload previous lobby if needed
 execute if score #Store lem.fullreset matches 1 run dimensionloader unload lem.base:the_lobby lem.base:menu/load/host/start/timer/lobbyunloaded
 
