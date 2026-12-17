@@ -541,7 +541,7 @@ scoreboard players set #Store lem.debug.mapreview.enabled 0
 #Halloween
 scoreboard players set #Store lem.event.halloween 0
 #Festive
-scoreboard players set #Store lem.event.festive 0
+scoreboard players set #Store lem.event.festive 1
 #Easter
 scoreboard players set #Store lem.event.easter 0
 #Public
