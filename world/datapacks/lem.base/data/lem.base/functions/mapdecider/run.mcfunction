@@ -28,6 +28,7 @@ function lem.base:mapdecider/check
 
 ##Stop lobby timer check
 schedule clear lem.base:lobby/timer/run/check
+schedule clear lem.base:lobby/timer/check
 
 ##Stop lobby custom scripts
 function lem.base:lobby/custom/stop

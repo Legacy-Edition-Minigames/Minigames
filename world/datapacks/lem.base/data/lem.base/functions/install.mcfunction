@@ -537,6 +537,16 @@ scoreboard players set #Store lem.gameicon 0
 ##Set map review status
 scoreboard players set #Store lem.debug.mapreview.enabled 0
 
+##Set events
+#Halloween
+scoreboard players set #Store lem.event.halloween 0
+#Festive
+scoreboard players set #Store lem.event.festive 1
+#Easter
+scoreboard players set #Store lem.event.easter 0
+#Public
+scoreboard players set #Store lem.event.public 0
+
 ##Set PID (Temporary!)
 #Reset stored PID
 scoreboard players reset #Store lem.pid
